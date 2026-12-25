@@ -38,3 +38,8 @@ yarn-error.log*
 # TypeScript
 *.tsbuildinfo
 client/next-env.d.ts
+
+# Local editor / MCP server config
+.mcp.json
+.markdown-collab/
+
