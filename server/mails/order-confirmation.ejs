@@ -1,0 +1,648 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html dir="ltr" xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <meta name="x-apple-disable-message-reformatting" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta content="telephone=no" name="format-detection" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="supported-color-schemes" content="light dark" />
+  <title>GrowthUpSkills — Order Confirmation</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style type="text/css">
+    @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+    /* ── Reset ── */
+    body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+    table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; border-collapse: collapse; border-spacing: 0; }
+    img { border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; display: block; }
+    #outlook a { padding: 0; }
+    .ReadMsgBody, .ExternalClass { width: 100%; }
+    .ExternalClass, .ExternalClass p, .ExternalClass span,
+    .ExternalClass font, .ExternalClass td, .ExternalClass div { line-height: 100%; }
+    body { margin: 0 !important; padding: 0 !important; width: 100% !important; }
+
+    /* ── Dark mode (default) ── */
+    body            { background-color: #0F172A; }
+    .wrap-bg        { background-color: #0F172A; }
+    .card           { background-color: #1E293B; }
+    .h1-name        { color: #F1F5F9; }
+    .p-body         { color: #94A3B8; }
+    .strong-accent  { color: #CBD5E1; }
+    .divider-td     { border-top: 1px solid rgba(255,255,255,0.07); }
+    .divider-td-footer { border-top: 1px solid rgba(255,255,255,0.06); }
+
+    /* Order table */
+    .order-box-bg   { background-color: #0F172A; border: 0.5px solid rgba(255,255,255,0.08); }
+    .order-meta-td  { background: rgba(255,255,255,0.03); border-bottom: 1px solid rgba(255,255,255,0.06); }
+    .order-meta-label { color: #475569; }
+    .order-meta-val { color: #94A3B8; }
+    .col-head       { color: #475569; border-bottom: 1px solid rgba(255,255,255,0.06); }
+    .col-val        { color: #CBD5E1; border-bottom: 1px solid rgba(255,255,255,0.04); }
+    .subtotal-row   { color: #64748B; border-top: 1px solid rgba(255,255,255,0.06); }
+    .total-row-td   { background: rgba(250,35,59,0.07); border: 1px solid rgba(250,35,59,0.18); }
+    .total-label    { color: #CBD5E1; }
+    .total-amount   { color: #fa233b; }
+
+    /* Footer */
+    .footer-bg          { background-color: #0A1224; }
+    .footer-link        { color: #334155; }
+    .footer-link-sep    { border-left: 1px solid rgba(255,255,255,0.06); }
+    .footer-copy-p      { color: #4E5C6E; }
+    .footer-copy-addr   { color: #4E5C6E; }
+    .social-icon-td     { background: #0D172D; border: 1px solid rgba(79,79,79,0.09); }
+    .social-label-span  { color: #1E3A5F; }
+    .inner-divider      { border-top: 1px solid rgba(255,255,255,0.05); }
+    .auto-note-td       { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); }
+    .auto-note-text     { color: #475569; }
+    .auto-note-link     { color: #fa233b; }
+
+    /* ── Light mode ── */
+    @media (prefers-color-scheme: light) {
+      body, .wrap-bg        { background-color: #EEF2F7 !important; }
+      .card                 { background-color: #FFFFFF !important;
+                              box-shadow: 0 0 0 1px rgba(0,0,0,0.06), 0 20px 48px rgba(0,0,0,0.08) !important; }
+      .h1-name              { color: #0F172A !important; }
+      .p-body               { color: #475569 !important; }
+      .strong-accent        { color: #0F172A !important; }
+      .divider-td           { border-top: 1px solid #E2E8F0 !important; }
+      .divider-td-footer    { border-top: 1px solid #E2E8F0 !important; }
+      .order-box-bg         { background-color: #F8FAFC !important; border: 0.5px solid #E2E8F0 !important; }
+      .order-meta-td        { background: rgba(0,0,0,0.02) !important; border-bottom: 1px solid #E2E8F0 !important; }
+      .order-meta-label     { color: #94A3B8 !important; }
+      .order-meta-val       { color: #475569 !important; }
+      .col-head             { color: #94A3B8 !important; border-bottom: 1px solid #E2E8F0 !important; }
+      .col-val              { color: #1E293B !important; border-bottom: 1px solid #F1F5F9 !important; }
+      .subtotal-row         { color: #94A3B8 !important; border-top: 1px solid #E2E8F0 !important; }
+      .total-row-td         { background: rgba(250,35,59,0.05) !important; border: 1px solid rgba(250,35,59,0.15) !important; }
+      .total-label          { color: #1E293B !important; }
+      .total-amount         { color: #fa233b !important; }
+      .footer-bg            { background-color: #F1F5F9 !important; }
+      .footer-link          { color: #475569 !important; }
+      .footer-link-sep      { border-left: 1px solid #CBD5E1 !important; }
+      .footer-copy-p        { color: #64748B !important; }
+      .footer-copy-addr     { color: #94A3B8 !important; }
+      .social-icon-td       { background: #F1F5F9 !important; border: 1px solid #E2E8F0 !important; }
+      .social-label-span    { color: #94A3B8 !important; }
+      .inner-divider        { border-top: 1px solid #E2E8F0 !important; }
+      .auto-note-td         { background: #F1F5F9 !important; border: 1px solid #E2E8F0 !important; }
+      .auto-note-text       { color: #64748B !important; }
+      .auto-note-link       { color: #fa233b !important; }
+    }
+
+    /* ── Hover ── */
+    a.footer-link:hover      { color: #fa233b !important; text-decoration: underline !important; }
+    a.social-circle:hover td { background: #1C3160E2 !important; border-color: rgba(82,82,82,0.45) !important; }
+
+    /* ── Responsive ── */
+    @media only screen and (max-width: 380px) {
+      .email-container { width: 100% !important; }
+      .body-pad        { padding: 24px 16px 28px !important; }
+      .footer-pad      { padding: 22px 16px 28px !important; }
+      .logo-img        { width: 140px !important; }
+      .h1-name         { font-size: 22px !important; }
+      .order-col       { font-size: 11px !important; padding: 8px 6px !important; }
+      .nav-row-wrap td { display: block !important; width: 100% !important;
+                         text-align: center !important; padding: 7px 0 !important;
+                         border-left: none !important; border-bottom: 1px solid rgba(255,255,255,0.05) !important; }
+      .social-row-td   { padding: 0 4px !important; }
+      .social-icon-td  { width: 36px !important; height: 36px !important; }
+      .social-icon-img { width: 17px !important; height: 17px !important; }
+    }
+    @media only screen and (min-width: 381px) and (max-width: 600px) {
+      .email-container { width: 100% !important; }
+      .body-pad        { padding: 30px 22px 32px !important; }
+      .footer-pad      { padding: 26px 22px 30px !important; }
+      .logo-img        { width: 160px !important; }
+      .h1-name         { font-size: 26px !important; }
+      .nav-row-wrap td { display: block !important; width: 100% !important;
+                         text-align: center !important; padding: 7px 0 !important;
+                         border-left: none !important; border-bottom: 1px solid rgba(255,255,255,0.05) !important; }
+      .social-row-td   { padding: 0 5px !important; }
+    }
+    @media only screen and (min-width: 601px) and (max-width: 768px) {
+      .email-container { width: 92% !important; }
+      .body-pad        { padding: 36px 36px 32px !important; }
+      .footer-pad      { padding: 26px 36px 30px !important; }
+    }
+    @media only screen and (min-width: 769px) {
+      .email-container { width: 600px !important; }
+    }
+  </style>
+</head>
+
+<body class="wrap-bg" style="margin:0;padding:0;background-color:#0F172A;font-family:'DM Sans',Arial,sans-serif;-webkit-font-smoothing:antialiased;">
+
+  <!-- Hidden preheader -->
+  <div style="display:none;max-height:0;overflow:hidden;mso-hide:all;font-size:1px;color:#0F172A;line-height:1px;">
+    Your GrowthUpSkills order is confirmed! Thank you for your purchase.&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;
+  </div>
+
+  <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%"
+         class="wrap-bg" style="background-color:#0F172A;min-width:100%;">
+    <tr>
+      <td align="center" style="padding:36px 12px 44px;">
+
+        <!-- ════════════════════ CARD ════════════════════ -->
+        <table role="presentation" cellspacing="0" cellpadding="0" border="0"
+               width="580" class="email-container card"
+               style="background-color:#1E293B;border-radius:20px;overflow:hidden;
+                      box-shadow:0 0 0 1px rgba(255,255,255,0.06),0 28px 70px rgba(0,0,0,0.75);
+                      max-width:580px;width:100%;">
+
+          <!-- Top accent bar — green for success -->
+          <tr>
+            <td style="background:linear-gradient(90deg,#059669 0%,#10B981 45%,#059669 100%);
+                       height:3px;font-size:0;line-height:0;mso-line-height-rule:exactly;">&nbsp;</td>
+          </tr>
+
+          <!-- ── LOGO ── -->
+          <tr>
+            <td align="center" style="padding:36px 40px 24px;">
+              <a href="https://growthupskills.vercel.app" target="_blank" style="text-decoration:none;">
+                <img class="logo-img"
+                     src="https://res.cloudinary.com/dlhdtmow2/image/upload/v1773840302/GrowthUpSkills_ew59q7.svg"
+                     alt="GrowthUpSkills" width="200" height="auto"
+                     style="display:block;max-width:200px;height:auto;margin:0 auto;" />
+              </a>
+            </td>
+          </tr>
+
+          <!-- ── Divider ── -->
+          <tr>
+            <td style="padding:0 40px;">
+              <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                <tr><td class="divider-td" style="font-size:0;line-height:0;mso-line-height-rule:exactly;">&nbsp;</td></tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- ══ BODY ══ -->
+          <tr>
+            <td class="body-pad" style="padding:40px 48px 36px;">
+
+              <!-- Success badge -->
+              <table role="presentation" cellspacing="0" cellpadding="0" border="0">
+                <tr>
+                  <td style="background:rgba(5,150,105,0.10);border:1px solid rgba(5,150,105,0.25);
+                             border-radius:100px;padding:5px 14px 5px 10px;vertical-align:middle;">
+                    <img src="https://img.icons8.com/fluency/24/checkmark--v1.png" alt=""
+                         width="13" height="13"
+                         style="display:inline-block;vertical-align:middle;margin-right:6px;" />
+                    <span style="font-family:'DM Sans',Arial,sans-serif;font-size:10px;font-weight:600;
+                                 letter-spacing:1.8px;text-transform:uppercase;color:#10B981;vertical-align:middle;">
+                      Order Confirmed
+                    </span>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- Greeting -->
+              <h1 class="h1-name"
+                  style="margin:20px 0 0;font-family:'DM Serif Display',Georgia,serif;
+                         font-size:34px;font-weight:400;line-height:1.28;color:#F1F5F9;
+                         letter-spacing:-0.4px;mso-line-height-rule:exactly;">
+                Thank you, <span style="color:#10B981;font-style:italic;"><%= order.name.split(' ')[0] %></span>! 🎉
+              </h1>
+
+              <!-- Sub text -->
+              <p class="p-body"
+                 style="margin:14px 0 0;font-family:'DM Sans',Arial,sans-serif;font-size:14.5px;
+                        line-height:1.75;color:#94A3B8;font-weight:300;max-width:440px;
+                        mso-line-height-rule:exactly;">
+                Your purchase on <strong class="strong-accent" style="color:#CBD5E1;font-weight:600;">GrowthUpSkills</strong>
+                is confirmed. We're excited to have you start learning. Your order details are below.
+              </p>
+
+              <!-- ── ORDER BOX ── -->
+              <table role="presentation" cellspacing="0" cellpadding="0" border="0"
+                     width="100%" style="margin-top:32px;">
+                <tr>
+                  <td class="order-box-bg"
+                      style="background:#0F172A;border:0.5px solid rgba(255,255,255,0.08);
+                             border-radius:3px;overflow:hidden;">
+
+                    <!-- Order meta row -->
+                    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                      <tr>
+                        <td class="order-meta-td"
+                            style="background:rgba(255,255,255,0.03);
+                                   border-bottom:1px solid rgba(255,255,255,0.06);
+                                   padding:14px 20px;">
+                          <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                            <tr>
+                              <td width="50%" style="vertical-align:top;">
+                                <p class="order-meta-label"
+                                   style="margin:0 0 3px;font-family:'DM Sans',Arial,sans-serif;
+                                          font-size:9px;font-weight:600;letter-spacing:1.5px;
+                                          text-transform:uppercase;color:#475569;mso-line-height-rule:exactly;">
+                                  Order ID
+                                </p>
+                                <p class="order-meta-val"
+                                   style="margin:0;font-family:'DM Sans',Arial,sans-serif;
+                                          font-size:12px;font-weight:500;color:#94A3B8;
+                                          letter-spacing:0.3px;mso-line-height-rule:exactly;">
+                                  #<%= order._id %>
+                                </p>
+                              </td>
+                              <td width="50%" style="vertical-align:top;text-align:right;">
+                                <p class="order-meta-label"
+                                   style="margin:0 0 3px;font-family:'DM Sans',Arial,sans-serif;
+                                          font-size:9px;font-weight:600;letter-spacing:1.5px;
+                                          text-transform:uppercase;color:#475569;mso-line-height-rule:exactly;">
+                                  Order Date
+                                </p>
+                                <p class="order-meta-val"
+                                   style="margin:0;font-family:'DM Sans',Arial,sans-serif;
+                                          font-size:12px;font-weight:500;color:#94A3B8;
+                                          letter-spacing:0.3px;mso-line-height-rule:exactly;">
+                                  <%= order.date %>
+                                </p>
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+
+                    <!-- Column headers -->
+                    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                      <tr>
+                        <td class="col-head order-col"
+                            width="60%"
+                            style="padding:10px 20px;font-family:'DM Sans',Arial,sans-serif;
+                                   font-size:10px;font-weight:600;letter-spacing:1.5px;
+                                   text-transform:uppercase;color:#475569;
+                                   border-bottom:1px solid rgba(255,255,255,0.06);
+                                   mso-line-height-rule:exactly;">
+                          Item
+                        </td>
+                        <td class="col-head order-col"
+                            width="15%"
+                            style="padding:10px 8px;font-family:'DM Sans',Arial,sans-serif;
+                                   font-size:10px;font-weight:600;letter-spacing:1.5px;
+                                   text-transform:uppercase;color:#475569;text-align:center;
+                                   border-bottom:1px solid rgba(255,255,255,0.06);
+                                   mso-line-height-rule:exactly;">
+                          Qty
+                        </td>
+                        <td class="col-head order-col"
+                            width="25%"
+                            style="padding:10px 20px 10px 8px;font-family:'DM Sans',Arial,sans-serif;
+                                   font-size:10px;font-weight:600;letter-spacing:1.5px;
+                                   text-transform:uppercase;color:#475569;text-align:right;
+                                   border-bottom:1px solid rgba(255,255,255,0.06);
+                                   mso-line-height-rule:exactly;">
+                          Price
+                        </td>
+                      </tr>
+                    </table>
+
+                    <!-- Item row -->
+                    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                      <tr>
+                        <td class="col-val order-col"
+                            width="60%"
+                            style="padding:14px 20px;font-family:'DM Sans',Arial,sans-serif;
+                                   font-size:13px;font-weight:500;color:#CBD5E1;
+                                   border-bottom:1px solid rgba(255,255,255,0.04);
+                                   line-height:1.5;mso-line-height-rule:exactly;">
+                          <%= order.name %>
+                        </td>
+                        <td class="col-val order-col"
+                            width="15%"
+                            style="padding:14px 8px;font-family:'DM Sans',Arial,sans-serif;
+                                   font-size:13px;font-weight:400;color:#CBD5E1;
+                                   text-align:center;
+                                   border-bottom:1px solid rgba(255,255,255,0.04);
+                                   mso-line-height-rule:exactly;">
+                          1
+                        </td>
+                        <td class="col-val order-col"
+                            width="25%"
+                            style="padding:14px 20px 14px 8px;font-family:'DM Sans',Arial,sans-serif;
+                                   font-size:13px;font-weight:600;color:#CBD5E1;
+                                   text-align:right;
+                                   border-bottom:1px solid rgba(255,255,255,0.04);
+                                   mso-line-height-rule:exactly;">
+                          $<%= order.price %>
+                        </td>
+                      </tr>
+                    </table>
+
+                    <!-- Subtotal row -->
+                    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                      <tr>
+                        <td class="subtotal-row"
+                            style="padding:10px 20px;font-family:'DM Sans',Arial,sans-serif;
+                                   font-size:12px;font-weight:400;color:#64748B;
+                                   border-top:1px solid rgba(255,255,255,0.06);
+                                   text-align:right;mso-line-height-rule:exactly;"
+                            colspan="3">
+                          Subtotal: &nbsp;<strong style="font-weight:500;">$<%= order.price %></strong>
+                        </td>
+                      </tr>
+                    </table>
+
+                    <!-- Total row -->
+                    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%"
+                           style="padding:0 16px 16px;">
+                      <tr>
+                        <td style="padding:0 4px;">
+                          <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                            <tr>
+                              <td class="total-row-td"
+                                  style="background:rgba(250,35,59,0.07);
+                                         border:1px solid rgba(250,35,59,0.18);
+                                         border-radius:8px;padding:14px 20px;">
+                                <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                  <tr>
+                                    <td class="total-label"
+                                        style="font-family:'DM Sans',Arial,sans-serif;font-size:13px;
+                                               font-weight:600;color:#CBD5E1;letter-spacing:0.3px;
+                                               mso-line-height-rule:exactly;">
+                                      Total Amount Paid
+                                    </td>
+                                    <td class="total-amount"
+                                        style="font-family:'DM Serif Display',Georgia,serif;font-size:22px;
+                                               font-weight:400;color:#fa233b;text-align:right;
+                                               mso-line-height-rule:exactly;">
+                                      $<%= order.price %>
+                                    </td>
+                                  </tr>
+                                </table>
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+
+                  </td>
+                </tr>
+              </table>
+
+              <!-- Notice strip -->
+              <table role="presentation" cellspacing="0" cellpadding="0" border="0"
+                     width="100%" style="margin-top:24px;">
+                <tr>
+                  <td style="border-left:3px solid rgba(5,150,105,0.35);padding:6px 0 6px 16px;">
+                    <p class="p-body"
+                       style="margin:0;font-family:'DM Sans',Arial,sans-serif;font-size:12.5px;
+                              line-height:1.75;color:#94A3B8;font-weight:300;mso-line-height-rule:exactly;">
+                      You can access your course anytime from your
+                      <strong style="color:#10B981;font-weight:600;">GrowthUpSkills</strong>
+                      dashboard. Happy learning!
+                    </p>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- Visit link -->
+              <p class="p-body"
+                 style="margin:28px 0 0;font-family:'DM Sans',Arial,sans-serif;font-size:13px;
+                        line-height:1.7;color:#94A3B8;font-weight:500;mso-line-height-rule:exactly;">
+                Access your course:&nbsp;
+                <a href="https://growthupskills.vercel.app" target="_blank"
+                   style="font-family:'DM Serif Display',Georgia,serif;font-size:15px;
+                          font-weight:500;letter-spacing:0.2px;color:#10B981;text-decoration:underline;">
+                  GrowthUpSkills
+                </a>
+              </p>
+
+            </td>
+          </tr>
+
+          <!-- ── Divider before footer ── -->
+          <tr>
+            <td style="padding:0 40px;">
+              <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                <tr><td class="divider-td-footer" style="font-size:0;line-height:0;mso-line-height-rule:exactly;">&nbsp;</td></tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- ══════════════════ FOOTER ══════════════════ -->
+          <tr>
+            <td class="footer-bg footer-pad"
+                style="background-color:#0A1224;padding:28px 48px 32px;border-radius:0 0 20px 20px;">
+
+              <!-- Social icons -->
+              <table role="presentation" cellspacing="0" cellpadding="0" border="0"
+                     align="center" style="margin:0 auto 6px;">
+                <tr>
+                  <!-- Facebook -->
+                  <td class="social-row-td" style="padding:0 7px;">
+                    <a href="https://www.facebook.com/samratsatyam09" target="_blank" class="social-circle"
+                       style="display:block;text-decoration:none;border-radius:3px;overflow:hidden;">
+                      <table role="presentation" cellspacing="0" cellpadding="0" border="0">
+                        <tr>
+                          <td class="social-icon-td"
+                              style="background:#0D172D;border:1px solid rgba(79,79,79,0.09);
+                                     border-radius:3px;width:42px;height:42px;text-align:center;vertical-align:middle;">
+                            <img class="social-icon-img" src="https://img.icons8.com/fluency/32/facebook-new.png"
+                                 alt="Facebook" width="20" height="20"
+                                 style="display:inline-block;vertical-align:middle;" />
+                          </td>
+                        </tr>
+                      </table>
+                    </a>
+                  </td>
+                  <!-- X / Twitter -->
+                  <td class="social-row-td" style="padding:0 7px;">
+                    <a href="https://x.com/samrat_satyam_9" target="_blank" class="social-circle"
+                       style="display:block;text-decoration:none;border-radius:3px;overflow:hidden;">
+                      <table role="presentation" cellspacing="0" cellpadding="0" border="0">
+                        <tr>
+                          <td class="social-icon-td"
+                              style="background:#0D172D;border:1px solid rgba(79,79,79,0.09);
+                                     border-radius:3px;width:42px;height:42px;text-align:center;vertical-align:middle;">
+                            <img class="social-icon-img" src="https://img.icons8.com/fluency/32/twitterx.png"
+                                 alt="X / Twitter" width="20" height="20"
+                                 style="display:inline-block;vertical-align:middle;" />
+                          </td>
+                        </tr>
+                      </table>
+                    </a>
+                  </td>
+                  <!-- Instagram -->
+                  <td class="social-row-td" style="padding:0 7px;">
+                    <a href="https://www.instagram.com/samrat_satyam_09/" target="_blank" class="social-circle"
+                       style="display:block;text-decoration:none;border-radius:3px;overflow:hidden;">
+                      <table role="presentation" cellspacing="0" cellpadding="0" border="0">
+                        <tr>
+                          <td class="social-icon-td"
+                              style="background:#0D172D;border:1px solid rgba(79,79,79,0.09);
+                                     border-radius:3px;width:42px;height:42px;text-align:center;vertical-align:middle;">
+                            <img class="social-icon-img" src="https://img.icons8.com/fluency/32/instagram-new.png"
+                                 alt="Instagram" width="20" height="20"
+                                 style="display:inline-block;vertical-align:middle;" />
+                          </td>
+                        </tr>
+                      </table>
+                    </a>
+                  </td>
+                  <!-- LinkedIn -->
+                  <td class="social-row-td" style="padding:0 7px;">
+                    <a href="https://www.linkedin.com/in/samrat-satyam-09-/" target="_blank" class="social-circle"
+                       style="display:block;text-decoration:none;border-radius:3px;overflow:hidden;">
+                      <table role="presentation" cellspacing="0" cellpadding="0" border="0">
+                        <tr>
+                          <td class="social-icon-td"
+                              style="background:#0D172D;border:1px solid rgba(79,79,79,0.09);
+                                     border-radius:3px;width:42px;height:42px;text-align:center;vertical-align:middle;">
+                            <img class="social-icon-img" src="https://img.icons8.com/fluency/32/linkedin.png"
+                                 alt="LinkedIn" width="20" height="20"
+                                 style="display:inline-block;vertical-align:middle;" />
+                          </td>
+                        </tr>
+                      </table>
+                    </a>
+                  </td>
+                  <!-- GitHub -->
+                  <td class="social-row-td" style="padding:0 7px;">
+                    <a href="https://github.com/samrat-satyam-09" target="_blank" class="social-circle"
+                       style="display:block;text-decoration:none;border-radius:3px;overflow:hidden;">
+                      <table role="presentation" cellspacing="0" cellpadding="0" border="0">
+                        <tr>
+                          <td class="social-icon-td"
+                              style="background:#0D172D;border:1px solid rgba(79,79,79,0.09);
+                                     border-radius:3px;width:42px;height:42px;text-align:center;vertical-align:middle;">
+                            <img class="social-icon-img" src="https://img.icons8.com/fluency/32/github.png"
+                                 alt="GitHub" width="20" height="20"
+                                 style="display:inline-block;vertical-align:middle;" />
+                          </td>
+                        </tr>
+                      </table>
+                    </a>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- Social labels -->
+              <table role="presentation" cellspacing="0" cellpadding="0" border="0"
+                     align="center" style="margin:0 auto 24px;">
+                <tr>
+                  <td style="width:56px;text-align:center;padding:5px 7px;">
+                    <span class="social-label-span" style="font-family:'DM Sans',Arial,sans-serif;font-size:9px;color:#1E3A5F;letter-spacing:0.6px;text-transform:uppercase;font-weight:500;">Facebook</span>
+                  </td>
+                  <td style="width:56px;text-align:center;padding:5px 7px;">
+                    <span class="social-label-span" style="font-family:'DM Sans',Arial,sans-serif;font-size:9px;color:#1E3A5F;letter-spacing:0.6px;text-transform:uppercase;font-weight:500;">Twitter</span>
+                  </td>
+                  <td style="width:56px;text-align:center;padding:5px 7px;">
+                    <span class="social-label-span" style="font-family:'DM Sans',Arial,sans-serif;font-size:9px;color:#1E3A5F;letter-spacing:0.6px;text-transform:uppercase;font-weight:500;">Instagram</span>
+                  </td>
+                  <td style="width:56px;text-align:center;padding:5px 7px;">
+                    <span class="social-label-span" style="font-family:'DM Sans',Arial,sans-serif;font-size:9px;color:#1E3A5F;letter-spacing:0.6px;text-transform:uppercase;font-weight:500;">LinkedIn</span>
+                  </td>
+                  <td style="width:56px;text-align:center;padding:5px 7px;">
+                    <span class="social-label-span" style="font-family:'DM Sans',Arial,sans-serif;font-size:9px;color:#1E3A5F;letter-spacing:0.6px;text-transform:uppercase;font-weight:500;">GitHub</span>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- Inner divider -->
+              <table role="presentation" cellspacing="0" cellpadding="0" border="0"
+                     width="100%" style="margin-bottom:18px;">
+                <tr><td class="inner-divider" style="font-size:0;line-height:0;mso-line-height-rule:exactly;">&nbsp;</td></tr>
+              </table>
+
+              <!-- Nav links -->
+              <table role="presentation" cellspacing="0" cellpadding="0" border="0"
+                     align="center" class="nav-row-wrap" style="margin:0 auto 20px;">
+                <tr>
+                  <td align="center" valign="middle" style="padding:6px 10px;white-space:nowrap;">
+                    <a href="https://growthupskills.vercel.app" target="_blank" class="footer-link"
+                       style="font-family:'DM Sans',Arial,sans-serif;font-size:12px;font-weight:500;
+                              color:#334155;text-decoration:none;letter-spacing:0.2px;">
+                      🌐&nbsp; Visit Us
+                    </a>
+                  </td>
+                  <td align="center" valign="middle" class="footer-link-sep"
+                      style="padding:6px 10px;border-left:1px solid rgba(255,255,255,0.06);white-space:nowrap;">
+                    <a href="https://growthupskills.vercel.app/policy" target="_blank" class="footer-link"
+                       style="font-family:'DM Sans',Arial,sans-serif;font-size:12px;font-weight:500;
+                              color:#334155;text-decoration:none;letter-spacing:0.2px;">
+                      🔒&nbsp; Privacy Policy
+                    </a>
+                  </td>
+                  <td align="center" valign="middle" class="footer-link-sep"
+                      style="padding:6px 10px;border-left:1px solid rgba(255,255,255,0.06);white-space:nowrap;">
+                    <a href="https://growthupskills.vercel.app/terms" target="_blank" class="footer-link"
+                       style="font-family:'DM Sans',Arial,sans-serif;font-size:12px;font-weight:500;
+                              color:#334155;text-decoration:none;letter-spacing:0.2px;">
+                      📄&nbsp; Terms of Use
+                    </a>
+                  </td>
+                  <td align="center" valign="middle" class="footer-link-sep"
+                      style="padding:6px 10px;border-left:1px solid rgba(255,255,255,0.06);white-space:nowrap;">
+                    <a href="mailto:growthupskills@gmail.com" target="_blank" class="footer-link"
+                       style="font-family:'DM Sans',Arial,sans-serif;font-size:12px;font-weight:500;
+                              color:#334155;text-decoration:none;letter-spacing:0.2px;">
+                      ✉️&nbsp; Contact Us
+                    </a>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- Inner divider -->
+              <table role="presentation" cellspacing="0" cellpadding="0" border="0"
+                     width="100%" style="margin-bottom:16px;">
+                <tr><td class="inner-divider" style="font-size:0;line-height:0;mso-line-height-rule:exactly;">&nbsp;</td></tr>
+              </table>
+
+              <!-- Copyright -->
+              <p class="footer-copy-p"
+                 style="margin:0 0 3px;text-align:center;font-family:'DM Sans',Arial,sans-serif;
+                        font-size:12px;line-height:1.9;color:#4E5C6E;font-weight:400;letter-spacing:0.2px;
+                        mso-line-height-rule:exactly;">
+                &copy; 2026 &nbsp;<strong style="font-weight:600;color:#4E5C6E;">GrowthUpSkills</strong>&nbsp;
+                &mdash; All Rights Reserved.
+              </p>
+              <p class="footer-copy-addr"
+                 style="margin:0 0 22px;text-align:center;font-family:'DM Sans',Arial,sans-serif;
+                        font-size:12px;line-height:1.75;color:#4E5C6E;font-weight:300;letter-spacing:0.3px;
+                        mso-line-height-rule:exactly;">
+                Patna City, Patna, Bihar &mdash; 800007, India
+              </p>
+
+              <!-- Auto note strip -->
+              <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                <tr>
+                  <td class="auto-note-td"
+                      style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);
+                             border-radius:10px;padding:14px 20px;text-align:center;">
+                    <p class="auto-note-text"
+                       style="margin:0;font-family:'DM Sans',Arial,sans-serif;font-size:11.5px;
+                              line-height:1.8;color:#475569;font-weight:300;mso-line-height-rule:exactly;">
+                      If you have any questions about your order, please contact our support team.<br />
+                      For support:&nbsp;
+                      <a href="mailto:growthupskills@gmail.com" class="auto-note-link"
+                         style="color:#fa233b;text-decoration:none;font-weight:500;">
+                        growthupskills@gmail.com
+                      </a>
+                    </p>
+                  </td>
+                </tr>
+              </table>
+
+            </td>
+          </tr>
+
+          <!-- Bottom fade line — green for order -->
+          <tr>
+            <td style="background:linear-gradient(90deg,transparent 0%,rgba(5,150,105,0.25) 50%,transparent 100%);
+                       height:1px;font-size:0;line-height:0;mso-line-height-rule:exactly;">&nbsp;</td>
+          </tr>
+
+        </table>
+        <!-- ════════════════════ END CARD ════════════════════ -->
+
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>

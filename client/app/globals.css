@@ -1,0 +1,224 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 214, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* width */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #cacaca40;
+  border-radius: 20px;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  @apply dark:bg-[#282846];
+  border-radius: 5px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #9a9a9a;
+  @apply dark:bg-[#262639];
+}
+
+input[type="number"] {
+  appearance: textfield;
+}
+
+html {
+  color-scheme: dark light;
+  /* Ensure both dark and light are handled */
+}
+
+.first-letter::first-letter {
+  text-transform: uppercase;
+}
+
+.hover-button:hover .search-hover {
+  transform: scale(1.05);
+
+}
+
+.when-hover:hover .hover-underline {
+  @apply underline;
+  transition: all 0.3s ease-in-out;
+  text-decoration-thickness: 1px;
+}
+
+.Box-Shadow {
+  box-shadow: #0d21366c 0px 2px 8px 0px;
+}
+
+.Text-shadow {
+  text-shadow: 0 0.3px 0.5px #ccc,
+    0 0.2px 0 #c9c9c9,
+    0 0.2px 0 #bbb,
+    0 0px 0 #b9b9b9,
+    0 0px 0 #aaa
+}
+
+.Hover-Text-Shadow:hover {
+  text-shadow: 0 0.3px 0.5px #ccc,
+    0 0.2px 0 #c9c9c9,
+    0 0.2px 0 #bbb,
+    0 0px 0 #b9b9b9,
+    0 0px 0 #aaa
+}
+
+
+.text-greadient {
+  background: linear-gradient(90deg, #db0b2e, #ff7300, #ffeb00, #47ff00, #00ffee, #2a00ff, #ff00a2);
+  background-size: 400%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientAnimation 5s linear infinite;
+
+}
+
+.text-greadient-light {
+  background: linear-gradient(90deg, #db0b2e, #ff7300, #32065e, #1a4908, #205753, #00a6ff, #ff00a2);
+  background-size: 400%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientAnimation 5s linear infinite;
+
+}
+
+@keyframes gradientAnimation {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  100% {
+    background-position: 100% 50%;
+  }
+}
+
+.Banner1-shadow{
+  box-shadow: rgba(187, 223, 241, 0.829) 1px 2px 8px 4px;
+}
+
+.Banner2-shadow{
+  box-shadow: rgba(13, 28, 56, 0.573) 0px 2px 8px 2px;
+}
+
+.dark-hero_animation {
+  background-image: linear-gradient(147.92deg, rgba(13, 28, 56, 0.573) 10.41%, hsla(0, 0%, 0%, 0.377) 89.25%);
+  animation: changeBackgroundColor 5s infinite alternate;
+}
+
+
+.hero_animation {
+  background-image: linear-gradient(147.92deg, rgba(187, 223, 241, 0.829) 10.41%, hsla(195, 58%, 75%, 0.831) 89.25%);
+  animation: changeBackgroundColor 5s infinite alternate;
+}
+
+@keyframes changeBackgroundColor {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  16.67% {
+    opacity: 0.9;
+  }
+
+  33.33% {
+    opacity: 0.8;
+  }
+
+  50% {
+    opacity: 0.7;
+  }
+
+  66.67% {
+    opacity: 0.6;
+  }
+
+  83.33% {
+    opacity: 0.5;
+  }
+}
+
+@keyframes shake {
+  0% {
+    transform: translateX(0);
+  }
+
+  20% {
+    transform: translateX(-2px);
+  }
+
+  40% {
+    transform: translateX(2px);
+  }
+
+  60% {
+    transform: translateX(-2px);
+  }
+
+  80% {
+    transform: translateX(2px);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.shake {
+  animation: shake 0.5s ease-in-out;
+}
+
+/* Hero Review Section Animation */
+@keyframes moveLR {
+  0% {
+    transform: translateX(-85%);
+  }
+  100% {
+    transform: translateX(85%);
+  }
+}
+
+@keyframes moveRL {
+  0% {
+    transform: translateX(85%);
+  }
+  100% {
+    transform: translateX(-85%);
+  }
+}
+
+.animate-move-lr {
+  animation: moveLR 6s linear infinite alternate;
+}
+
+.animate-move-rl {
+  animation: moveRL 6s linear infinite alternate;
+}
